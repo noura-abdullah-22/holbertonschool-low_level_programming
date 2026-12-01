@@ -1,0 +1,10 @@
+# C - Singly linked lists
+
+This project covers singly linked lists in C: when to use them instead of arrays, and how to build and use them.
+
+## Files
+
+| File | Description |
+|------|-------------|
+| lists.h | Header file with the list_t structure and all prototypes |
+| 0-print_list.c | Prints all the elements of a list_t list |
