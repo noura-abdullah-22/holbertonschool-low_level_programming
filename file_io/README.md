@@ -1,0 +1,10 @@
+# C - File I/O
+
+This project covers file I/O in C with the open, read, write and close system calls: file descriptors, flags, and file permissions.
+
+## Files
+
+| File | Description |
+|------|-------------|
+| main.h | Header file with all prototypes |
+| 0-read_textfile.c | Reads a text file and prints it to the standard output |
