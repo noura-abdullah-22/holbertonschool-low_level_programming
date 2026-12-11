@@ -9,3 +9,4 @@ This project covers doubly linked lists in C: what they are and how to use them.
 | lists.h | Header file with the dlistint_t structure and all prototypes |
 | 0-print_dlistint.c | Prints all the elements of a dlistint_t list |
 | 1-dlistint_len.c | Returns the number of elements in a dlistint_t list |
+| 2-add_dnodeint.c | Adds a new node at the beginning of a dlistint_t list |
