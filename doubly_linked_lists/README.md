@@ -11,3 +11,4 @@ This project covers doubly linked lists in C: what they are and how to use them.
 | 1-dlistint_len.c | Returns the number of elements in a dlistint_t list |
 | 2-add_dnodeint.c | Adds a new node at the beginning of a dlistint_t list |
 | 3-add_dnodeint_end.c | Adds a new node at the end of a dlistint_t list |
+| 4-free_dlistint.c | Frees a dlistint_t list |
