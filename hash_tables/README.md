@@ -1,0 +1,10 @@
+# C - Hash tables
+
+This project covers hash tables in C: hash functions, collisions and chaining, and how to create, fill, read, print and delete a hash table.
+
+## Files
+
+| File | Description |
+|------|-------------|
+| hash_tables.h | Header file with the data structures and all prototypes |
+| 0-hash_table_create.c | Creates a hash table |
