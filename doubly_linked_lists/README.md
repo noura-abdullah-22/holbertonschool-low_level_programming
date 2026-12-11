@@ -1,0 +1,10 @@
+# C - Doubly linked lists
+
+This project covers doubly linked lists in C: what they are and how to use them.
+
+## Files
+
+| File | Description |
+|------|-------------|
+| lists.h | Header file with the dlistint_t structure and all prototypes |
+| 0-print_dlistint.c | Prints all the elements of a dlistint_t list |
